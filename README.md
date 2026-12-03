@@ -1,1 +1,1 @@
-# ai-training-week1
+﻿Matplotlib Charts and Git Workflow
